@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FixIt</string>
+
+    <!-- Écran de connexion -->
+    <string name="login_title">Bienvenue sur FixIt</string>
+    <string name="email_hint">Adresse e-mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="register_prompt">Pas encore de compte ?</string>
+    <string name="register_button">Créer un compte</string>
+</resources>

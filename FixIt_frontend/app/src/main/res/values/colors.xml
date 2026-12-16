@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main palette -->
+    <color name="brown">#4f2607</color>
+    <color name="deep_olive">#344536</color>
+
+    <!-- Backgrounds -->
+    <color name="sand">#EDE5D9</color>
+    <color name="light_beige">#E5D9C5</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Secondary colors -->
+    <color name="earth_brown">#A47755</color>
+    <color name="muted_ochre">#C49A6C</color>
+
+    <!-- Text -->
+    <color name="text_primary">#344536</color>
+    <color name="text_secondary">#77766B</color>
+
+    <!-- Borders -->
+    <color name="border">#DED5C5</color>
+    <color name="black">#FF000000</color>
+</resources>

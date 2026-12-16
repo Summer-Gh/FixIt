@@ -1,0 +1,11 @@
+package com.fixit.backend.repository;
+
+import com.fixit.backend.entity.Citoyen;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.Optional;
+
+public interface CitoyenRepository extends JpaRepository<Citoyen, Long> {
+
+    Optional<Citoyen> findByEmail(String email);
+
+}
